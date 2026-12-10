@@ -1,6 +1,8 @@
 # Optimization Grand Challenge 2026
 
-![Shipyard layout](shipyard_layout.jpg)
+## Competition Poster
+
+![OGC 2026 competition poster](poster_en.jpg)
 
 ### Welcome to the 2026 Optimization Grand Challenge.
 
