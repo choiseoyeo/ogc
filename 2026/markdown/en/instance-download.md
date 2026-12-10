@@ -5,12 +5,12 @@ Below are the download links for the problem files of the OGC 2026 Preliminary a
 
 ## Preliminary
 
-### Practice (public) problems
+### Practice (Public) Problems
 
 - [preliminary_train_set1.zip](instances/train/preliminary_train_set1.zip)
 - [preliminary_train_set2.zip](instances/train/preliminary_train_set2.zip)
 
-### Evaluation (hidden) problems
+### Evaluation (Private) Problems
 
 - [preliminary_test.zip](instances/test/preliminary_test.zip)
 
@@ -18,10 +18,10 @@ Below are the download links for the problem files of the OGC 2026 Preliminary a
 
 ## Final
 
-### Practice (public) problems
+### Practice (Public) Problems
 
 - [final_train.zip](instances/train/final_train.zip)
 
-### Evaluation (hidden) problems
+### Evaluation (Private) Problems
 
 - [final_test.zip](instances/test/final_test.zip)
