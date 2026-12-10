@@ -76,7 +76,7 @@ Gurobi와 FICO의 후원으로 다음 상용 솔버를 제출 알고리즘에서
 - Gurobi 13.0.2
 - Xpress 9.8.1
 
-라이선스 발급 방법은 [대회 소개](#main)의 "솔버 라이선스 안내"를 참고하세요.
+라이선스는 직접 발급받아야 합니다. Gurobi는 [Academic License](https://www.gurobi.com/academia/academic-program-and-licenses/) 절차를 이용하고, Xpress(FICO) 참가자 라이선스는 `support@optimasolution.co.kr`로 OGC 2026 참가자임을 밝혀 요청해 주세요.
 
 ---
 
@@ -190,14 +190,3 @@ python alg_tester_app.py
 **Problem** 탭에서는 문제·베이·블록의 상세 정보를, **Solution** 탭에서는 선택한 알고리즘의 해와 실행 가능성 검사 결과, 목적 함수 값을 볼 수 있으며, 베이 안의 블록 배치가 단면도로 시각화됩니다. 알고리즘은 하위 프로세스로 실행되므로 코드가 출력하는 stdout/stderr도 앱의 로그 패널에 표시됩니다. 이 도구에 쓰이는 `utils.py`는 공식 채점과 같은 검사기이므로, 여기서 `PASS`가 나오면 해가 유효한 것입니다.
 
 > 도구나 baseline에서 버그를 발견하면 대회 Discord 서버로 알려주세요.
-
----
-
-## 4. 제출 전 확인 사항
-
-- [ ] `myalgorithm.py`가 zip의 **최상위 경로**에 있는가? (`unzip -l 제출파일.zip`으로 확인)
-- [ ] 함수 이름과 시그니처가 `algorithm(prob_info, timelimit=60)`인가?
-- [ ] 개발 환경에만 있는 패키지와 절대 경로가 남아 있지 않은가?
-- [ ] 알고리즘이 `timelimit` 안에 스스로 종료하는가? (서버는 4코어/16GB로 제한)
-- [ ] `utils.py`를 수정하지 않았는가? (서버에서 덮어씌워집니다.)
-- [ ] zip 크기가 15MB 이하인가? 팀 대표 이메일에서 보내는가?

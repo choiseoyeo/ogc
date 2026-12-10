@@ -76,7 +76,7 @@ With generous support from Gurobi and FICO, submissions can use:
 - Gurobi 13.0.2
 - Xpress 9.8.1
 
-See "Solver Licenses" on the [main page](#main) for how to obtain licenses.
+Licenses must be obtained by participants. For Gurobi, use the [Academic License](https://www.gurobi.com/academia/academic-program-and-licenses/) procedure; for Xpress (FICO), request a participant license from `support@optimasolution.co.kr` and state that you are an OGC 2026 participant.
 
 ---
 
@@ -190,14 +190,3 @@ python alg_tester_app.py
 The **Problem** tab shows problem, bay, and block details. The **Solution** tab shows the solution, the feasibility check result, and the objective value; the arrangement of blocks in the bays is visualized with cross-sectional views. Your algorithm runs as a subprocess, so its stdout/stderr output appears in the app's log panel. The `utils.py` used here is the same checker used for official scoring, so a `PASS` result means the solution is valid.
 
 > Please report any bugs found in the tool or the baseline on the competition Discord server.
-
----
-
-## 4. Pre-submission Checklist
-
-- [ ] Is `myalgorithm.py` at the **root** of the zip? (check with `unzip -l submission.zip`)
-- [ ] Are the function name and signature exactly `algorithm(prob_info, timelimit=60)`?
-- [ ] Are packages and absolute paths that exist only in your development environment removed?
-- [ ] Does the algorithm terminate by itself within `timelimit`? (the server is limited to 4 cores / 16GB)
-- [ ] Is `utils.py` unmodified? (It is overwritten on the server.)
-- [ ] Is the zip at most 15MB, and sent from the team representative email?

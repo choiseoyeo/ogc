@@ -2,7 +2,7 @@
   "pages": [
     {
       "id": "problem-description",
-      "file": "problem-description.2ad2343abd.md",
+      "file": "problem-description.83f7d2a8a9.md",
       "title": {
         "en": "Problem Description & Ranking Criteria",
         "ko": "문제 설명 및 순위 결정 방법"
@@ -10,7 +10,7 @@
     },
     {
       "id": "baseline-algorithm",
-      "file": "baseline-algorithm.08a4948f68.md",
+      "file": "baseline-algorithm.93c2be6eef.md",
       "title": {
         "en": "Development Environment & Baseline Algorithm",
         "ko": "개발 환경 및 베이스라인 알고리즘"
@@ -54,6 +54,14 @@
       "title": {
         "en": "Award Ceremony Photos",
         "ko": "최종발표 및 시상식 사진"
+      }
+    },
+    {
+      "id": "instance-generation",
+      "file": "instance-generation.a4f55fb33e.md",
+      "title": {
+        "en": "Instance Generation Method",
+        "ko": "문제 생성 방법"
       }
     },
     {
@@ -104,6 +112,7 @@
         "ko": "문제 다운로드"
       },
       "items": [
+        "instance-generation",
         "instance-download"
       ]
     }
