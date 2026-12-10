@@ -1,8 +1,8 @@
-# 최종 순위 및 발표자료
+# Final Ranking and Presentations
 
-## 최종 결과
+## Final Results
 
-| 수상 등급 | 상금 | 팀 이름 | 국가 |
+| Award | Prize | Team | Country |
 | --- | --- | --- | --- |
 | 🏆 Grand Optimizer | KRW 70,000,000 | tishii24 | Japan |
 | 🥇 Master Optimizer | KRW 25,000,000 | TheFactoryMustGrow | Korea, Republic of |
@@ -25,6 +25,6 @@
 | ⭐ Optimizer of Merit | KRW 1,000,000 | newsky | Korea, Republic of |
 | ⭐ Optimizer of Merit | KRW 1,000,000 | OPTLSL | Korea, Republic of |
 
-## 발표자료
+## Presentation Materials
 
-*추후 공개*
+To be added later.

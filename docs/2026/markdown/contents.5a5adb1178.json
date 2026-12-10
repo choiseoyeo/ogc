@@ -18,7 +18,7 @@
     },
     {
       "id": "preliminary-results",
-      "file": "preliminary-results.797b52f7a4.md",
+      "file": "preliminary-results.7c7a6630e4.md",
       "title": {
         "en": "Preliminary Results",
         "ko": "예선 결과"
@@ -26,7 +26,7 @@
     },
     {
       "id": "final-notices",
-      "file": "final-notices.4ce3a66e9f.md",
+      "file": "final-notices.9e40dee0ec.md",
       "title": {
         "en": "Notices for Final Stage",
         "ko": "결선 관련 참고 사항"
@@ -34,7 +34,7 @@
     },
     {
       "id": "final-results",
-      "file": "final-results.67ac833a04.md",
+      "file": "final-results.a5e6696523.md",
       "title": {
         "en": "Final Results",
         "ko": "결선 결과"
@@ -42,7 +42,7 @@
     },
     {
       "id": "final-ranking",
-      "file": "final-ranking.95e7b35ab6.md",
+      "file": "final-ranking.4a3160e507.md",
       "title": {
         "en": "Final Ranking and Presentations",
         "ko": "최종 순위 및 발표자료"
@@ -50,7 +50,7 @@
     },
     {
       "id": "final-photos",
-      "file": "final-photos.ee6be57d12.md",
+      "file": "final-photos.7eec98f3d4.md",
       "title": {
         "en": "Award Ceremony Photos",
         "ko": "최종발표 및 시상식 사진"
@@ -58,7 +58,7 @@
     },
     {
       "id": "instance-generation",
-      "file": "instance-generation.a4f55fb33e.md",
+      "file": "instance-generation.d560d8e986.md",
       "title": {
         "en": "Instance Generation Method",
         "ko": "문제 생성 방법"

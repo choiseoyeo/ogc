@@ -27,4 +27,4 @@
 
 ## Presentation Materials
 
-*To be announced*
+To be added later.
