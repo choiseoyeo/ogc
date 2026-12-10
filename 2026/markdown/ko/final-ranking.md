@@ -2,8 +2,6 @@
 
 ## 최종 결과
 
-대회 사이트([optichallenge.com](https://optichallenge.com/leaderboard))의 최종 결과입니다. 최종 순위는 알고리즘 평가, 기술 보고서, 코드 심사, 발표 평가를 종합하여 결정되었으며, 수상팀 외 개별 평가 결과는 공개되지 않습니다.
-
 | 수상 등급 | 상금 | 팀 이름 | 국가 |
 | --- | --- | --- | --- |
 | 🏆 Grand Optimizer | KRW 70,000,000 | tishii24 | Japan |

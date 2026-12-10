@@ -2,8 +2,6 @@
 
 ## Final Results
 
-Final results as published on the competition website ([optichallenge.com](https://optichallenge.com/leaderboard)). The final ranking combines the algorithm evaluation, technical report, code review, and presentation; individual evaluation results other than the prize-winning teams are not disclosed.
-
 | Award | Prize | Team | Country |
 | --- | --- | --- | --- |
 | 🏆 Grand Optimizer | KRW 70,000,000 | tishii24 | Japan |
