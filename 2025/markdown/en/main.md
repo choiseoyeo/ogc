@@ -2,7 +2,7 @@
 
 ## Competition Poster
 
-![](poster.png)
+![Roll-on Roll-off Optimization](poster.png)
 
 Welcome to the 2025 Optimization Grand Challenge.
 

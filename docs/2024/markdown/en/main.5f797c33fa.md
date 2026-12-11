@@ -3,7 +3,7 @@
 
 ## Competition Poster
 
-![](poster.png)
+![2024 OGC Poster](poster.png)
 
 ## Competition Overview
 
