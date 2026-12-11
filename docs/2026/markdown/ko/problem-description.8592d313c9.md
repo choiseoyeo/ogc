@@ -2,8 +2,9 @@
 
 *Update history:*
 
-- *2026/06/15 - Problem Statement v1.2*
-- *2026/05/25 - initial page created*
+- *2026/06/15 - v1.2 - Section 3.1 on submission method revised.*
+- *2026/06/01 - v1.1 - Section 4.2.1 added (using other languages)*
+- *2026/05/16 - v1.0 - Problem Statement 공개*
 
 > 📄 공식 문서(영문, v1.2): [ogc2026_problem_statement.pdf](assets/ogc2026_problem_statement.pdf)
 >

@@ -2,8 +2,10 @@
 
 *Update history:*
 
-- *2026/06/12 - baseline updated to the latest version*
-- *2026/05/25 - initial page created*
+- *2026/06/12 - v1.3 - Fixed several bugs in baseline_greedy.py*
+- *2026/06/03 - v1.2 - Fixed a bug in check_feasibility()*
+- *2026/06/01 - v1.1 - baseline algorithm bug fixed*
+- *2026/05/16 - v1.0 - Baseline package released*
 
 This page explains how to write algorithm code for the competition, using the provided baseline algorithm as an example.
 

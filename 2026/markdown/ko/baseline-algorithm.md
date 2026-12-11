@@ -2,8 +2,10 @@
 
 *Update history:*
 
-- *2026/06/12 - baseline 최신 버전 업데이트*
-- *2026/05/25 - initial page created*
+- *2026/06/12 - v1.3 - Fixed several bugs in baseline_greedy.py*
+- *2026/06/03 - v1.2 - check_feasibility() 버그 수정*
+- *2026/06/01 - v1.1 - baseline algorithm bug fixed*
+- *2026/05/16 - v1.0 - Baseline 알고리즘 및 개발환경 공개*
 
 본 페이지에서는 경연에 참가하기 위해 알고리즘 코드를 작성하는 방법을 예제로 제공되는 baseline 알고리즘을 통해 설명합니다.
 
