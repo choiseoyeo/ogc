@@ -65,13 +65,6 @@ Total prize pool: **KRW 200 million** (approx. USD 130,000)
 
 The competition has two stages: **Preliminary** and **Final**. Participants may use any methodology — mathematical optimization, machine learning, heuristics, or a hybrid.
 
-### Algorithm Submission
-
-- Email a single zip file to `submission@optichallenge.com` from the **team representative email** used for registration.
-- `myalgorithm.py` must be at the root of the decompressed zip.
-- The server automatically runs the submitted code on hidden instances.
-- See [Problem Description & Ranking Criteria](#problem-description) for details.
-
 ### Leaderboard Policy
 
 During each stage, the leaderboard showed **tiers** (e.g., top 10, top 20, top 30) rather than exact ranks. Exact rankings are revealed only after all evaluations of the stage are complete.
