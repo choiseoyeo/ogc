@@ -21,6 +21,12 @@
     />
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <link rel="stylesheet" href="../styles.ec248aaf09.css" />
+    <style>
+        /* 좁은 화면: 표는 가로 스크롤, 본문 영역은 화면 폭을 넘지 않도록 */
+        .layout > .main-content { min-width: 0; }
+        .table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 16px; -webkit-overflow-scrolling: touch; }
+        .table-scroll > table { width: auto; min-width: 100%; margin: 0; }
+    </style>
     <!-- Year-specific overrides (if needed) -->
     <!-- <link rel="stylesheet" href="styles.488b17f19a.css" />
     <!-- Highlight.js for syntax highlighting -->
@@ -87,7 +93,11 @@
         // 원본 렌더러
         const originalImage = renderer.image.bind(renderer);
         const originalLink = renderer.link.bind(renderer);
-        
+        const originalTable = renderer.table.bind(renderer);
+
+        // 표를 가로 스크롤 영역으로 감싸기 (좁은 화면에서 표가 페이지 폭을 넓히지 않도록)
+        renderer.table = (token) => `<div class="table-scroll">${originalTable(token)}</div>`;
+
         // 커스텀 이미지 렌더러
         renderer.image = (token) => {
             let href = token.href;
