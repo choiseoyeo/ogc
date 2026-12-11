@@ -1,8 +1,8 @@
-# Final Ranking and Presentations
+# 최종 순위 및 발표자료
 
-## Final Results
+## 최종 결과
 
-| Award | Prize | Team | Country |
+| 수상 등급 | 상금 | 팀 이름 | 국가 |
 | --- | --- | --- | --- |
 | 🏆 Grand Optimizer | KRW 70,000,000 | tishii24 | Japan |
 | 🥇 Master Optimizer | KRW 25,000,000 | TheFactoryMustGrow | Korea, Republic of |
@@ -25,11 +25,11 @@
 | ⭐ Optimizer of Merit | KRW 1,000,000 | newsky | Korea, Republic of |
 | ⭐ Optimizer of Merit | KRW 1,000,000 | OPTLSL | Korea, Republic of |
 
-## Presentation Materials
+## 발표자료
 
 ### tishii24
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/oWAsaC4LKCY"
@@ -41,9 +41,11 @@
   </iframe>
 </div>
 
+- [tishii24 Slides](slides/tishii24_slides.pdf)
+
 ### TheFactoryMustGrow
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/63SoxB40Csg"
@@ -55,9 +57,11 @@
   </iframe>
 </div>
 
+- [TheFactoryMustGrow Slides](slides/TheFactoryMustGrow_slides.pdf)
+
 ### Issyk Cool
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/4dS_DfvGLnI"
@@ -69,9 +73,11 @@
   </iframe>
 </div>
 
+- [Issyk Cool Slides](slides/IssykCool_slides.pdf)
+
 ### BoosilGamja
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/SIfLW2bTNIw"
@@ -83,9 +89,11 @@
   </iframe>
 </div>
 
+- [BoosilGamja Slides](slides/BoosilGamja_slides.pdf)
+
 ### MSS
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/ewO2HD7dhAg"
@@ -97,9 +105,11 @@
   </iframe>
 </div>
 
+- [MSS Slides](slides/MSS_slides.pdf)
+
 ### 최적화야호
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/QAZSHMwtN04"
@@ -111,9 +121,11 @@
   </iframe>
 </div>
 
+- [최적화야호 Slides](slides/최적화야호_slides.pdf)
+
 ### BONOBONO
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/wsd0uAd16b8"
@@ -125,9 +137,11 @@
   </iframe>
 </div>
 
+- [BONOBONO Slides](slides/BONOBONO_slides.pdf)
+
 ### OGiC
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/y3jX_P72RVQ"
@@ -139,9 +153,11 @@
   </iframe>
 </div>
 
+- [OGiC Slides](slides/OGiC_slides.pdf)
+
 ### AmazeAmazeAmaze
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/FBV6XGpSUUQ"
@@ -153,9 +169,11 @@
   </iframe>
 </div>
 
+- [AmazeAmazeAmaze Slides](slides/AmazeAmazeAmaze_slides.pdf)
+
 ### 나무늘보
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/7uG5MWVId50"
@@ -167,9 +185,11 @@
   </iframe>
 </div>
 
+- [나무늘보 Slides](slides/나무늘보_slides.pdf)
+
 ### Trough
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/RIfH5vkwh2E"
@@ -181,9 +201,11 @@
   </iframe>
 </div>
 
+- [Trough Slides](slides/Trough_slides.pdf)
+
 ### OPTALL
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/g_KmN75TVrg"
@@ -195,9 +217,11 @@
   </iframe>
 </div>
 
+- [OPTALL Slides](slides/OPTALL_slides.pdf)
+
 ### 최대난제
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/4qDEh6dfcGs"
@@ -209,9 +233,11 @@
   </iframe>
 </div>
 
+- [최대난제 Slides](slides/최대난제_slides.pdf)
+
 ### ChatOPT
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/BJFvzruD6AE"
@@ -223,9 +249,11 @@
   </iframe>
 </div>
 
+- [ChatOPT Slides](slides/ChatOPT_slides.pdf)
+
 ### Team name
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/A7wg4-z9iIc"
@@ -237,9 +265,11 @@
   </iframe>
 </div>
 
+- [Team name Slides](slides/Team_name_slides.pdf)
+
 ### kgu_mis_21
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/UbJ_cSuu9zc"
@@ -251,9 +281,11 @@
   </iframe>
 </div>
 
+- [kgu_mis_21 Slides](slides/kgu_mis_21_slides.pdf)
+
 ### Cook
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/KFZDewiE1wc"
@@ -265,9 +297,11 @@
   </iframe>
 </div>
 
+- [Cook Slides](slides/Cook_slides.pdf)
+
 ### ESI
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/6ArMyqIaSsw"
@@ -279,9 +313,11 @@
   </iframe>
 </div>
 
+- [ESI Slides](slides/ESI_slides.pdf)
+
 ### newsky
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/wr3fnG14ynw"
@@ -295,7 +331,7 @@
 
 ### OPTLSL
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/PflJwCCjsOY"
@@ -306,3 +342,5 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [OPTLSL Slides](slides/OPTLSL_slides.pdf)

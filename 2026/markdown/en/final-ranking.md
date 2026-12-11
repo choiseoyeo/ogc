@@ -41,6 +41,8 @@
   </iframe>
 </div>
 
+- [tishii24 Slides](slides/tishii24_slides.pdf)
+
 ### TheFactoryMustGrow
 
 - Presentation video
@@ -54,6 +56,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [TheFactoryMustGrow Slides](slides/TheFactoryMustGrow_slides.pdf)
 
 ### Issyk Cool
 
@@ -69,6 +73,8 @@
   </iframe>
 </div>
 
+- [Issyk Cool Slides](slides/IssykCool_slides.pdf)
+
 ### BoosilGamja
 
 - Presentation video
@@ -82,6 +88,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [BoosilGamja Slides](slides/BoosilGamja_slides.pdf)
 
 ### MSS
 
@@ -97,6 +105,8 @@
   </iframe>
 </div>
 
+- [MSS Slides](slides/MSS_slides.pdf)
+
 ### 최적화야호
 
 - Presentation video
@@ -110,6 +120,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [최적화야호 Slides](slides/최적화야호_slides.pdf)
 
 ### BONOBONO
 
@@ -125,6 +137,8 @@
   </iframe>
 </div>
 
+- [BONOBONO Slides](slides/BONOBONO_slides.pdf)
+
 ### OGiC
 
 - Presentation video
@@ -138,6 +152,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [OGiC Slides](slides/OGiC_slides.pdf)
 
 ### AmazeAmazeAmaze
 
@@ -153,6 +169,8 @@
   </iframe>
 </div>
 
+- [AmazeAmazeAmaze Slides](slides/AmazeAmazeAmaze_slides.pdf)
+
 ### 나무늘보
 
 - Presentation video
@@ -166,6 +184,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [나무늘보 Slides](slides/나무늘보_slides.pdf)
 
 ### Trough
 
@@ -181,6 +201,8 @@
   </iframe>
 </div>
 
+- [Trough Slides](slides/Trough_slides.pdf)
+
 ### OPTALL
 
 - Presentation video
@@ -194,6 +216,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [OPTALL Slides](slides/OPTALL_slides.pdf)
 
 ### 최대난제
 
@@ -209,6 +233,8 @@
   </iframe>
 </div>
 
+- [최대난제 Slides](slides/최대난제_slides.pdf)
+
 ### ChatOPT
 
 - Presentation video
@@ -222,6 +248,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [ChatOPT Slides](slides/ChatOPT_slides.pdf)
 
 ### Team name
 
@@ -237,6 +265,8 @@
   </iframe>
 </div>
 
+- [Team name Slides](slides/Team_name_slides.pdf)
+
 ### kgu_mis_21
 
 - Presentation video
@@ -250,6 +280,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [kgu_mis_21 Slides](slides/kgu_mis_21_slides.pdf)
 
 ### Cook
 
@@ -265,6 +297,8 @@
   </iframe>
 </div>
 
+- [Cook Slides](slides/Cook_slides.pdf)
+
 ### ESI
 
 - Presentation video
@@ -278,6 +312,8 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [ESI Slides](slides/ESI_slides.pdf)
 
 ### newsky
 
@@ -306,3 +342,5 @@
     allowfullscreen>
   </iframe>
 </div>
+
+- [OPTLSL Slides](slides/OPTLSL_slides.pdf)
