@@ -7,19 +7,19 @@
 ![](pt_3.jpg)
 
 
-## Grand Optimizer
+## 🏆 Grand Optimizer
 
 ![](Grand_Optimizer.jpg)
 
 
-## Master Optimizer
+## 🥇 Master Optimizer
 
 ![](Master_Optimizer_1.jpg)
 
 ![](Master_Optimizer_2.jpg)
 
 
-## Expert Optimizer
+## 🥈 Expert Optimizer
 
 ![](Expert_Optimizer_1.jpg)
 
@@ -28,7 +28,7 @@
 ![](Expert_Optimizer_3.jpg)
 
 
-## Advanced Optimizer
+## 🥉 Advanced Optimizer
 
 ![](Advanced_Optimizer_1.jpg)
 
