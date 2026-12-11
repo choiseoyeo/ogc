@@ -189,4 +189,4 @@ python alg_tester_app.py
 
 **Problem** 탭에서는 문제·베이·블록의 상세 정보를, **Solution** 탭에서는 선택한 알고리즘의 해와 실행 가능성 검사 결과, 목적 함수 값을 볼 수 있으며, 베이 안의 블록 배치가 단면도로 시각화됩니다. 알고리즘은 하위 프로세스로 실행되므로 코드가 출력하는 stdout/stderr도 앱의 로그 패널에 표시됩니다. 이 도구에 쓰이는 `utils.py`는 공식 채점과 같은 검사기이므로, 여기서 `PASS`가 나오면 해가 유효한 것입니다.
 
-> 도구나 baseline에서 버그를 발견하면 대회 Discord 서버로 알려주세요.
+> 도구나 baseline에서 버그를 발견하면 [대회 Discord 서버](https://discord.gg/VHHdrx9sxs)로 알려주세요.

@@ -189,4 +189,4 @@ python alg_tester_app.py
 
 The **Problem** tab shows problem, bay, and block details. The **Solution** tab shows the solution, the feasibility check result, and the objective value; the arrangement of blocks in the bays is visualized with cross-sectional views. Your algorithm runs as a subprocess, so its stdout/stderr output appears in the app's log panel. The `utils.py` used here is the same checker used for official scoring, so a `PASS` result means the solution is valid.
 
-> Please report any bugs found in the tool or the baseline on the competition Discord server.
+> Please report any bugs found in the tool or the baseline on the [competition Discord server](https://discord.gg/VHHdrx9sxs).
