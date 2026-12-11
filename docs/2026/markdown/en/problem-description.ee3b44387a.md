@@ -91,7 +91,7 @@ Two blocks in the same bay on the same day **collide** if the interiors of the l
 
 - **Bay containment constraint**: Each block must be fully contained within its assigned bay.
 - **Layer collision-free constraint**: For any day and bay, any two distinct blocks must be collision-free **layer by layer at the same level**. Two blocks that overlap in the top view can still be feasible if their layers at the same level do not collide.
-- **Crane operation constraint**: To place or remove a block, the crane must be able to move it **vertically** without interference. A block's layer must be collision-free with layers of other blocks in the bay at the **same or higher levels**. For example, a block that overhangs a large lower layer of an existing block cannot be put in or pulled out, whereas the opposite case is fine.
+- **Crane operation constraint**: To place or remove a block, the crane must be able to move it **vertically** without interference. A block's layer must be collision-free with layers of other blocks in the bay at the **same or higher levels**. For example, Figure 7(d) of the official document shows that Block 2 violates the crane operation constraint if it is put in or pulled out while Block 1 already exists. On the other hand, Block 1 can be craned even if Block 2 exists.
 
 > For formal definitions with equations and figures, see Section 1.6 and Figure 7 of the [official PDF](assets/ogc2026_problem_statement.pdf).
 

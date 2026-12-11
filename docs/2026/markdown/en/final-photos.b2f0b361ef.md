@@ -1,6 +1,4 @@
-# 최종발표 및 시상식 사진
-
-## 시상식 사진
+# Award Ceremony Photos
 
 ![](pt_1.jpg)
 

@@ -12,7 +12,7 @@
 
 ## About the Competition
 
-OGC 2026 tackles **a real shipbuilding problem in which spatial packing and time scheduling are tightly intertwined**. Decide where, in what orientation, and when to place and remove each block, and build the most efficient production scenario.
+OGC 2026 tackles **a real shipbuilding problem in which spatial packing and time scheduling are tightly intertwined**. Decide where, in what orientation, and when to place and remove each block to build the most efficient production scenario.
 
 - Hosts: LG CNS, Korean Institute of Industrial Engineers (KIIE)
 - Sponsors: Gurobi, FICO, DSE Trade, IISI
@@ -84,4 +84,4 @@ During each stage, the leaderboard showed **tiers** (e.g., top 10, top 20, top 3
 
 - Evaluation criteria and procedures are determined at the committee's discretion. Apart from the final rankings of prize-winning teams, individual evaluation results are not disclosed.
 - Algorithm code and technical reports submitted by finalists are made public; all submitted code must be eligible for open-source release.
-- Awards may be revoked after the results if misconduct such as plagiarism is substantiated.
+- Even after the final results are announced, awards may be revoked if misconduct such as plagiarism is confirmed.

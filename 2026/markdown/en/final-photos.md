@@ -1,7 +1,5 @@
 # Award Ceremony Photos
 
-## Awards Ceremony Photos
-
 ![](pt_1.jpg)
 
 ![](pt_2.jpg)
