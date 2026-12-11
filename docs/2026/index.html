@@ -144,7 +144,14 @@
             }
 
             token.href = href;
-            return originalLink(token);
+            const html = originalLink(token);
+
+            // 외부 사이트 링크는 새 탭에서 열기 (iframe 안에서는 Discord 등이 연결을 거부함)
+            // 파일 다운로드(Release) 링크는 그대로 둠
+            if (/^https?:\/\//.test(href) && !href.includes('/releases/download/')) {
+                return html.replace('<a ', '<a target="_blank" rel="noopener noreferrer" ');
+            }
+            return html;
         };
         
         // marked 옵션 설정
