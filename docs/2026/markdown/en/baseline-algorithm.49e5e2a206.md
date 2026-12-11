@@ -66,7 +66,7 @@ Notable Python packages in the environment:
 - Other Python packages or libraries can be used by **zipping all required files** into your submission archive.
 - Depending on hardware/OS, environment creation may fail (especially with pytorch, tensorflow, etc.). If you do not use those packages, remove them from the yml file and retry.
 - This conda environment is provided to improve compatibility with the evaluation server. It is **not mandatory**, behavior may differ by OS, and general conda/Python issues are the team's responsibility.
-- You can request installation of additional packages; the organizing committee decides whether to install them. Use the competition Discord server for questions and requests. ([Join Discord](https://discord.gg/VHHdrx9sxs))
+- You can request installation of additional packages; the organizing committee decides whether to install them. Please let the organizing committee know of any questions and requests.
 - There is **no dedicated GPU** on the evaluation server. ML-based algorithms are permitted as long as they run on a CPU.
 
 ### Commercial MIP Solvers
@@ -189,4 +189,4 @@ python alg_tester_app.py
 
 The **Problem** tab shows problem, bay, and block details. The **Solution** tab shows the solution, the feasibility check result, and the objective value; the arrangement of blocks in the bays is visualized with cross-sectional views. Your algorithm runs as a subprocess, so its stdout/stderr output appears in the app's log panel. The `utils.py` used here is the same checker used for official scoring, so a `PASS` result means the solution is valid.
 
-> Please report any bugs found in the tool or the baseline on the [competition Discord server](https://discord.gg/VHHdrx9sxs).
+> Please report any bugs found in the tool or the baseline to the organizing committee.
