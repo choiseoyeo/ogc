@@ -2,7 +2,7 @@
 
 ## Competition Poster
 
-![OGC 2026 competition poster](poster_en.jpg)
+![](poster_en.jpg)
 
 ### Welcome to the 2026 Optimization Grand Challenge.
 
