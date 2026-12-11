@@ -329,6 +329,9 @@
   </iframe>
 </div>
 
+- [newsky Slides](slides/newsky_slides.pdf)
+
+
 ### OPTLSL
 
 - 발표 동영상

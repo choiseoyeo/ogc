@@ -1,8 +1,8 @@
-# Final Ranking and Presentations
+# 최종 순위 및 발표자료
 
-## Final Results
+## 최종 결과
 
-| Award | Prize | Team | Country |
+| 수상 등급 | 상금 | 팀 이름 | 국가 |
 | --- | --- | --- | --- |
 | 🏆 Grand Optimizer | KRW 70,000,000 | tishii24 | Japan |
 | 🥇 Master Optimizer | KRW 25,000,000 | TheFactoryMustGrow | Korea, Republic of |
@@ -25,11 +25,11 @@
 | ⭐ Optimizer of Merit | KRW 1,000,000 | newsky | Korea, Republic of |
 | ⭐ Optimizer of Merit | KRW 1,000,000 | OPTLSL | Korea, Republic of |
 
-## Presentation Materials
+## 발표자료
 
 ### tishii24
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/oWAsaC4LKCY"
@@ -45,7 +45,7 @@
 
 ### TheFactoryMustGrow
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/63SoxB40Csg"
@@ -61,7 +61,7 @@
 
 ### Issyk Cool
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/4dS_DfvGLnI"
@@ -77,7 +77,7 @@
 
 ### BoosilGamja
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/SIfLW2bTNIw"
@@ -93,7 +93,7 @@
 
 ### MSS
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/ewO2HD7dhAg"
@@ -109,7 +109,7 @@
 
 ### 최적화야호
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/QAZSHMwtN04"
@@ -125,7 +125,7 @@
 
 ### BONOBONO
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/wsd0uAd16b8"
@@ -141,7 +141,7 @@
 
 ### OGiC
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/y3jX_P72RVQ"
@@ -157,7 +157,7 @@
 
 ### AmazeAmazeAmaze
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/FBV6XGpSUUQ"
@@ -173,7 +173,7 @@
 
 ### 나무늘보
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/7uG5MWVId50"
@@ -189,7 +189,7 @@
 
 ### Trough
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/RIfH5vkwh2E"
@@ -205,7 +205,7 @@
 
 ### OPTALL
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/g_KmN75TVrg"
@@ -221,7 +221,7 @@
 
 ### 최대난제
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/4qDEh6dfcGs"
@@ -237,7 +237,7 @@
 
 ### ChatOPT
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/BJFvzruD6AE"
@@ -253,7 +253,7 @@
 
 ### Team name
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/A7wg4-z9iIc"
@@ -269,7 +269,7 @@
 
 ### kgu_mis_21
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/UbJ_cSuu9zc"
@@ -285,7 +285,7 @@
 
 ### Cook
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/KFZDewiE1wc"
@@ -301,7 +301,7 @@
 
 ### ESI
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/6ArMyqIaSsw"
@@ -317,7 +317,7 @@
 
 ### newsky
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/wr3fnG14ynw"
@@ -329,9 +329,12 @@
   </iframe>
 </div>
 
+- [newsky Slides](slides/newsky_slides.pdf)
+
+
 ### OPTLSL
 
-- Presentation video
+- 발표 동영상
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
     src="https://www.youtube.com/embed/PflJwCCjsOY"
