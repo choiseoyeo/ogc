@@ -1,4 +1,4 @@
-# Final Results
+# Final Leaderboard Results
 
 [Final Stage Report (PDF)](assets/Final_stage_submission_results.pdf)
 

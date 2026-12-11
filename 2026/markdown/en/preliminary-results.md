@@ -1,4 +1,4 @@
-# Preliminary Results
+# Preliminary Leaderboard Results
 
 [Preliminary Stage Report (PDF)](assets/preliminary_final_report.pdf)
 

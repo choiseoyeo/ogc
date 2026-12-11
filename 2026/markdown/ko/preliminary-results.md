@@ -1,4 +1,4 @@
-# 예선 결과
+# 예선 리더보드 결과
 
 [예선 최종 리포트 (PDF)](assets/preliminary_final_report.pdf)
 

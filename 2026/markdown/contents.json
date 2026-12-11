@@ -20,8 +20,8 @@
       "id": "preliminary-results",
       "file": "preliminary-results.md",
       "title": {
-        "en": "Preliminary Results",
-        "ko": "예선 결과"
+        "en": "Preliminary Leaderboard Results",
+        "ko": "예선 리더보드 결과"
       }
     },
     {
@@ -44,8 +44,8 @@
       "id": "final-results",
       "file": "final-results.md",
       "title": {
-        "en": "Final Results",
-        "ko": "결선 결과"
+        "en": "Final Leaderboard Results",
+        "ko": "결선 리더보드 결과"
       }
     },
     {

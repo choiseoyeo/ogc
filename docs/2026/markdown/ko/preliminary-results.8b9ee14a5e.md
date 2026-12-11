@@ -1,22 +1,22 @@
-# Preliminary Results
+# 예선 리더보드 결과
 
-[Preliminary Stage Report (PDF)](assets/preliminary_final_report.pdf)
+[예선 최종 리포트 (PDF)](assets/preliminary_final_report.pdf)
 
-## Competition Overview
+## 대회 개요
 
-- Registered teams: **958**
-- Teams with at least one accepted submission (ranked): **408** (42.6% of registered teams)
-- Total submissions received: **7482**, of which **6701** were accepted
+- 등록 팀: **958**
+- 1회 이상 제출이 수락된(순위 산정) 팀: **408** (등록 팀의 42.6%)
+- 총 제출 수: **7482**, 이 중 수락 **6701**
   - rejected_cooldown: 470
   - rejected_no_attachment: 57
   - rejected_no_entrypoint: 239
   - rejected_out_of_period: 12
   - rejected_size_exceeded: 3
-- Mean submissions per ranked team: 16.42, median: 12, max: 82, min: 1
+- 팀당 평균 제출 수: 16.42, 중앙값: 12, 최대: 82, 최소: 1
 
-## Hidden Problem Specifications
+## 평가 문제 사양
 
-| Problem | Time limit (s) | Bays | Blocks | w1 | w2 | w3 |
+| 문제 | 제한 시간 (s) | 베이 수 | 블록 수 | w1 | w2 | w3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | P1 | 60 | 3 | 100 | 21,622 | 10 | 150 |
 | P2 | 120 | 2 | 150 | 8,000 | 4 | 200 |
@@ -25,11 +25,11 @@
 | P5 | 600 | 4 | 200 | 13,333 | 7 | 133 |
 | P6 | 900 | 3 | 250 | 6,667 | 8 | 150 |
 
-## Full Team Ranking
+## 전체 팀 순위
 
-Each problem cell shows the objective value with the corresponding score in parentheses.
+각 문제 칸은 목적함수 값과 괄호 안의 점수입니다.
 
-| Rank | Team | # of subs. | P1 | P2 | P3 | P4 | P5 | P6 | Total score |
+| 순위 | 팀 | 제출 수 | P1 | P2 | P3 | P4 | P5 | P6 | 총점 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | tishii24 | 16 | 11,280 (408) | 31,368 (408) | 76,705 (404) | 2,184,953 (406) | 8,308,369 (406) | 25,755,076 (408) | 2,440 |
 | 2 | OPTALL | 25 | 11,280 (408) | 31,368 (408) | 70,920 (408) | 2,190,492 (405) | 8,740,008 (404) | 26,576,665 (405) | 2,438 |

@@ -1,4 +1,4 @@
-# 결선 결과
+# 결선 리더보드 결과
 
 [결선 제출 결과 (PDF)](assets/Final_stage_submission_results.pdf)
 
