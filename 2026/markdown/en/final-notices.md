@@ -1,8 +1,18 @@
 # Notices for Final Stage
 
-Finally, we are pleased to announce the teams selected for the online presentation evaluation!
+## Selection for the Online Presentation Evaluation
 
-(Listed in alphabetical order)
+Of the finalist teams, the following 20 teams have been selected for the online presentation evaluation.
+
+The selection was based on a comprehensive review of the following:
+
+- Final-stage algorithm evaluation results (leaderboard)
+- Additional evaluation using hidden instances
+- Technical reports
+
+The final ranking is determined by adding the presentation evaluation to the above. For details, see [Problem Description & Ranking Criteria](#problem-description).
+
+### Selected Teams (listed in alphabetical order)
 
 - 나무늘보
 - 최대난제
@@ -24,5 +34,3 @@ Finally, we are pleased to announce the teams selected for the online presentati
 - TheFactoryMustGrow
 - tishii24
 - Trough
-
-These teams were selected based on a comprehensive review of their final-stage performance, additional evaluations using hidden instances, and technical reports.
