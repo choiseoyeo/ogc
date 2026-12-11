@@ -25,6 +25,14 @@
       }
     },
     {
+      "id": "preliminary-reports",
+      "file": "preliminary-reports.680e782ac2.md",
+      "title": {
+        "en": "Preliminary Technical Reports",
+        "ko": "예선 기술 보고서"
+      }
+    },
+    {
       "id": "final-notices",
       "file": "final-notices.9e40dee0ec.md",
       "title": {
@@ -91,7 +99,8 @@
         "ko": "예선"
       },
       "items": [
-        "preliminary-results"
+        "preliminary-results",
+        "preliminary-reports"
       ]
     },
     {
